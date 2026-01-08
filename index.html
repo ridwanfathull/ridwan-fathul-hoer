@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Ridwan Fathul Hoer</title>
+    <link href="src/output.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- PRELOADER -->
+    <div id="preloader" class="fixed inset-0 bg-white flex items-center justify-center z-9999">
+        <div class="loader w-12 h-12 border-4 border-slate-300 border-t-orange-500 rounded-full animate-spin"></div>
+    </div>
+    <!-- END PRELOADER -->
+    <!-- Header Start  -->
+    <header class="absolute top-0 left-0 w-full flex items-center z-10">
+        <div class="container">
+            <div class="flex items-center justify-between relative">
+                <div class="px-4">
+                    <a href="#home" class="font-bold text-lg text-orange-500 left-14 block py-6">@ridwann_kiwan</a>
+                </div>
+                <div class="flex items-center px-4">
+                    <button id="hamburger" name="hamburger" type="button" class="block absolute right-4 lg:hidden">
+                        <span class="hamburger-line transition duration-300 ease-in-out origin-top-left"></span>
+                        <span class="hamburger-line transition duration-300 ease-in-out"></span>
+                        <span class="hamburger-line transition duration-300 ease-in-out origin-bottom-left"></span>
+                    </button>
+                    <nav id="nav-menu"
+                        class="hidden absolute py-5 bg-white dark:bg-slate-900 shadow-lg rounded-lg max-w-62.5 w-full right-4 top-full lg:block lg:static lg:bg-transparent lg:max-w-full lg:shadow-none lg:rounded-none">
+                        <ul class="block lg:flex lg:items-center">
+                            <li class="group">
+                                <a href="#home"
+                                    class="text-base text-dark dark:text-white py-2 mx-8 flex group-hover:text-orange-500">Beranda</a>
+                            </li>
+                            <li class="group">
+                                <a href="#about"
+                                    class="text-base text-dark py-2 mx-8 flex group-hover:text-orange-500">About</a>
+                            </li>
+                            <li class="group">
+                                <a href="#gallery"
+                                    class="text-base text-dark py-2 mx-8 flex group-hover:text-orange-500">Gallery</a>
+                            </li>
+                            <li class="group">
+                                <a href="#clients"
+                                    class="text-base text-dark py-2 mx-8 flex group-hover:text-orange-500">Hobi</a>
+                            </li>
+                            <li class="group">
+                                <a href="#blog"
+                                    class="text-base text-dark py-2 mx-8 flex group-hover:text-orange-500">Blog</a>
+                            </li>
+                            <li class="group">
+                                <a href="#contact"
+                                    class="text-base text-dark py-2 mx-8 flex group-hover:text-orange-500">Contact</a>
+                            </li>
+                            <!-- 🔥 Dark Mode Toggle as Navbar Item -->
+                            <li class="group lg:ml-4 mt-3 lg:mt-0 mx-8 lg:mx-0">
+                                <button id="dark-toggle" class="relative w-10 h-9 rounded-full flex justify-center
+           bg-slate-200 dark:bg-slate-700 transition">
+                                    <span id="icon-sun-moon"
+                                        class="block w-7 h-6 transition-transform duration-500 ease-in-out">
+                                    </span>
+                                </button>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Hero Section Start -->
+    <section id="home" class="pt-32 md:pt-40">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap items-center gap-8 lg:gap-12">
+                <!-- Left Section Start -->
+                <div class="w-full px-4 lg:w-1/2">
+                    <!-- Greeting dengan layout baru -->
+                    <div class="mb-8">
+                        <div class="inline-flex items-center gap-3 mb-4">
+                            <span class="text-3xl">👋</span>
+                            <span class="text-xl font-medium text-slate-600 dark:text-slate-300">Halo Semua, saya</span>
+                        </div>
+
+                        <!-- Nama dengan layout baru -->
+                        <div class="space-y-2 mb-6">
+                            <h1 class="font-bold text-dark dark:text-white text-5xl md:text-6xl lg:text-7xl">
+                                Ridwan Fathul
+                            </h1>
+                            <h1 class="font-bold text-dark dark:text-white text-5xl md:text-6xl lg:text-7xl">
+                                <span
+                                    class="bg-linear-to-r from-orange-500 to-orange-600 bg-clip-text text-transparent">Hoer</span>
+                            </h1>
+                        </div>
+
+                        <!-- Profesi dengan desain baru -->
+                        <div class="mb-8">
+                            <div
+                                class="inline-flex items-center gap-3 px-4 py-2 bg-orange-100 dark:bg-orange-900/30 rounded-full">
+                                <span class="w-2 h-2 bg-orange-500 rounded-full animate-pulse"></span>
+                                <span id="typingText"
+                                    class="text-lg font-semibold text-orange-600 dark:text-orange-400">Mahasiswa
+                                    Aktif</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Deskripsi dengan layout baru -->
+                    <div class="mb-10 max-w-lg">
+                        <div
+                            class="relative p-6 bg-orange-50 dark:bg-orange-900/20 rounded-2xl border border-orange-200 dark:border-orange-800">
+                            <div
+                                class="absolute -top-3 -left-3 w-6 h-6 bg-orange-500 rounded-full flex items-center justify-center">
+                                <span class="text-white text-sm">❝</span>
+                            </div>
+                            <p class="font-medium text-slate-700 dark:text-slate-300 text-lg leading-relaxed">
+                                "Mahasiswa aktif Universitas Subang Ilmu Komputer dengan hoby
+                                <span class="font-bold text-orange-600 dark:text-orange-400">fotografer</span>,
+                                <span class="font-bold text-orange-600 dark:text-orange-400">gym</span>,
+                                <span class="font-bold text-orange-600 dark:text-orange-400">running</span>,
+                                dan
+                                <span class="font-bold text-orange-600 dark:text-orange-400">editing</span>"
+                            </p>
+                            <div
+                                class="absolute -bottom-3 -right-3 w-6 h-6 bg-orange-500 rounded-full flex items-center justify-center">
+                                <span class="text-white text-sm rotate-180">❝</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTA Button dengan layout baru -->
+                    <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                        <!-- WhatsApp Button -->
+                        <a href="https://wa.me/6283821958153" target="_blank" class="flex-1">
+                            <button class="group w-full relative overflow-hidden text-base font-semibold text-white 
+                                    bg-linear-to-r from-orange-500 to-orange-600 py-4 px-8 rounded-xl 
+                                    hover:shadow-xl hover:shadow-orange-500/25 transition-all duration-300 ease-out
+                                    hover:scale-[1.02] active:scale-95">
+                                <span class="relative z-10 flex items-center justify-center gap-3">
+                                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                                    <span>Hubungi Saya via WhatsApp</span>
+                                </span>
+                                <span
+                                    class="absolute inset-0 bg-linear-to-r from-orange-600 to-orange-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+                            </button>
+                        </a>
+
+                        <!-- Gallery Button -->
+                        <a href="#gallery" class="flex-1">
+                            <button class="group w-full text-base font-semibold text-orange-600 dark:text-orange-400 
+                                    border-2 border-orange-500 dark:border-orange-600 py-4 px-8 rounded-xl 
+                                    hover:bg-orange-50 dark:hover:bg-orange-900/20 transition-all duration-300
+                                    hover:scale-[1.02] active:scale-95">
+                                <span class="flex items-center justify-center gap-3">
+                                    <i data-lucide="camera" class="w-5 h-5"></i>
+                                    <span>Lihat Foto Gallery</span>
+                                </span>
+                            </button>
+                        </a>
+                    </div>
+
+                    <!-- Social Links Mini -->
+                    <div class="mt-12">
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mb-4 text-center lg:text-left">Temukan saya
+                            di:</p>
+                        <div class="flex items-center justify-center lg:justify-start gap-4">
+                            <a href="https://www.instagram.com/ridwann_kiwan?igsh=a3pkdmZnYzZyNXNz" target="_blank"
+                                class="social-btn-mini group">
+                                <i data-lucide="instagram"></i>
+                            </a>
+                            <a href="https://wa.me/6283821958153" target="_blank" class="social-btn-mini group">
+                                <i data-lucide="message-circle"></i>
+                            </a>
+                            <a href="https://instagram.com" target="_blank" class="social-btn-mini group">
+                                <i data-lucide="camera"></i>
+                            </a>
+                            <a href="mailto:ridwan@unsub.ac.id" target="_blank" class="social-btn-mini group">
+                                <i data-lucide="mail"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Left Section End -->
+
+                <!-- Right Section Start -->
+                <div class="w-full px-4 lg:w-1/2 flex justify-center lg:justify-end">
+                    <div class="relative">
+                        <!-- Foto dengan frame oranye -->
+                        <div class="relative w-72 h-72 md:w-96 md:h-96 lg:w-[28rem] lg:h-[28rem]">
+                            <!-- Frame gradient oranye -->
+                            <div
+                                class="absolute inset-0 bg-linear-to-br from-orange-400/20 via-transparent to-orange-600/20 rounded-3xl blur-xl">
+                            </div>
+
+                            <!-- Foto utama dengan border oranye -->
+                            <div class="relative z-10 w-full h-full">
+                                <div
+                                    class="w-full h-full rounded-3xl overflow-hidden border-8 border-white dark:border-slate-800 shadow-2xl">
+                                    <img src="img/foto.jpg" alt="Ridwan Fathul Hoer"
+                                        class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-500" />
+                                </div>
+                            </div>
+
+                            <!-- Decorative elements oranye -->
+                            <div
+                                class="absolute -top-4 -right-4 w-24 h-24 bg-linear-to-br from-orange-400 to-orange-600 rounded-full opacity-20 blur-md">
+                            </div>
+                            <div
+                                class="absolute -bottom-6 -left-6 w-28 h-28 bg-linear-to-tr from-orange-500 to-orange-700 rounded-full opacity-20 blur-md">
+                            </div>
+
+                            <!-- Floating badge oranye -->
+                            <div
+                                class="absolute -bottom-4 -right-4 bg-linear-to-r from-orange-500 to-orange-600 text-white px-5 py-3 rounded-full shadow-lg flex items-center gap-2 z-20">
+                                <i data-lucide="camera" class="w-5 h-5"></i>
+                                <span class="text-sm font-bold">FOTOGRAFER</span>
+                            </div>
+                        </div>
+
+                        <!-- Dekorasi Blob animasi oranye -->
+                        <div class="absolute -z-10 -bottom-12 -left-12 w-80 h-80 md:w-96 md:h-96">
+                            <svg width="100%" height="100%" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                <path fill="#fb923c"
+                                    d="M70.9,-16.8C79.5,3.4,65.5,37.1,40.2,55.6C14.8,74.1,-21.9,77.4,-40.9,62.2C-60,46.9,-61.4,13.3,-51.6,-8.6C-41.9,-30.4,-20.9,-40.4,5.1,-42C31.2,-43.7,62.4,-37,70.9,-16.8Z"
+                                    transform="translate(100 100)">
+                                    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+                                        values="M70.9,-16.8C79.5,3.4,65.5,37.1,40.2,55.6C14.8,74.1,-21.9,77.4,-40.9,62.2C-60,46.9,-61.4,13.3,-51.6,-8.6C-41.9,-30.4,-20.9,-40.4,5.1,-42C31.2,-43.7,62.4,-37,70.9,-16.8Z;
+                                                M65.3,-10.8C75.8,6.9,68.5,37.4,49.9,54.1C31.3,70.7,1.4,73.4,-20.4,61.5C-42.2,49.6,-54.8,22.9,-52.7,-1.2C-50.6,-25.4,-33.9,-47,-12.1,-54.2C9.7,-61.4,54.8,-28.5,65.3,-10.8Z;
+                                                M70.9,-16.8C79.5,3.4,65.5,37.1,40.2,55.6C14.8,74.1,-21.9,77.4,-40.9,62.2C-60,46.9,-61.4,13.3,-51.6,-8.6C-41.9,-30.4,-20.9,-40.4,5.1,-42C31.2,-43.7,62.4,-37,70.9,-16.8Z" />
+                                </path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Section End -->
+            </div>
+        </div>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- About Section Start -->
+    <section id="about" class="pt-36 pb-32">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap items-start lg:items-center">
+                <!-- Left Content -->
+                <div class="w-full px-4 mb-10 lg:w-1/2">
+                    <h4 class="font-bold uppercase text-orange-500 text-lg mb-3">Tentang Saya</h4>
+                    <h2 class="font-bold text-dark text-3xl lg:text-4xl mb-5 max-w-md">
+                        Mahasiswa Aktif Universitas Subang
+                    </h2>
+                    <p class="font-medium text-base lg:text-lg text-slate-500 max-w-xl leading-relaxed">
+                        Saya Ridwan Fathul Hoer, mahasiswa aktif Program Studi Ilmu Komputer Universitas Subang.
+                        Selain fokus pada studi, saya juga memiliki passion dalam dunia fotografi, fitness,
+                        dan editing visual. Saya percaya bahwa keseimbangan antara akademik dan hobi adalah
+                        kunci untuk pengembangan diri yang optimal.
+                    </p>
+                </div>
+                <!-- Right Content -->
+                <div class="w-full px-4 lg:w-1/2">
+                    <h3 class="font-semibold text-dark text-2xl lg:text-3xl mb-4 lg:pt-6">
+                        Passion & Hobi
+                    </h3>
+                    <p class="font-medium text-base lg:text-lg text-slate-500 mb-6 leading-relaxed">
+                        Saya sangat menikmati kegiatan yang melibatkan kreativitas visual dan aktivitas fisik.
+                        Jangan ragu untuk berdiskusi tentang fotografi, gym, atau proyek editing!
+                    </p>
+                    <!-- Hobi Icons -->
+                    <div class="flex items-center flex-wrap gap-4">
+                        <div class="hobby-item group">
+                            <i data-lucide="camera" class="w-6 h-6"></i>
+                            <span class="text-sm mt-1">Fotografi</span>
+                        </div>
+                        <div class="hobby-item group">
+                            <i data-lucide="dumbbell" class="w-6 h-6"></i>
+                            <span class="text-sm mt-1">Gym</span>
+                        </div>
+                        <div class="hobby-item group">
+                            <i data-lucide="activity" class="w-6 h-6"></i>
+                            <span class="text-sm mt-1">Running</span>
+                        </div>
+                        <div class="hobby-item group">
+                            <i data-lucide="edit" class="w-6 h-6"></i>
+                            <span class="text-sm mt-1">Editing</span>
+                        </div>
+                        <div class="hobby-item group">
+                            <i data-lucide="code" class="w-6 h-6"></i>
+                            <span class="text-sm mt-1">Programming</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Section End -->
+
+    <!-- Gallery Section Start (HANYA 6 FOTO) - FOKUS FOTOGRAFI -->
+    <section id="gallery" class="pt-36 pb-16 bg-slate-100 dark:bg-slate-900">
+        <div class="container">
+            <div class="w-full px-4">
+                <div class="max-w-xl mx-auto text-center mb-16">
+                    <h4 class="font-semibold text-lg text-orange-500 mb-2">Gallery Foto</h4>
+                    <h2 class="font-bold text-dark text-3xl mb-4 sm:text-4xl lg:text-5xl">Karya Fotografi</h2>
+                    <p class="font-medium text-md text-slate-500 md:text-lg">Kumpulan hasil jepretan kamera dari
+                        berbagai momen dan sudut pandang.</p>
+                </div>
+            </div>
+            <div class="w-full px-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:w-10/12 xl:mx-auto">
+                <!-- Item 1 - Landscape -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                    <img src="img/gallery/1.jpg" alt="Landscape Photography"
+                        class="portfolio-img w-full h-60 object-cover cursor-pointer transition duration-500 group-hover:scale-110" />
+                    <!-- Overlay -->
+                    <div
+                        class="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <h3 class="text-white text-xl font-semibold">Landscape</h3>
+                    </div>
+                </div>
+                <!-- Item 2 - Portrait -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                    <img src="img/gallery/2.jpg" alt="Portrait Photography"
+                        class="portfolio-img w-full h-60 object-cover cursor-pointer transition duration-500 group-hover:scale-110" />
+                    <div
+                        class="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <h3 class="text-white text-xl font-semibold">Portrait</h3>
+                    </div>
+                </div>
+                <!-- Item 3 - Street -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                    <img src="img/gallery/3.jpg" alt="Street Photography"
+                        class="portfolio-img w-full h-60 object-cover cursor-pointer transition duration-500 group-hover:scale-110" />
+                    <div
+                        class="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <h3 class="text-white text-xl font-semibold">Street</h3>
+                    </div>
+                </div>
+                <!-- Item 4 - Nature -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                    <img src="img/gallery/4.jpg" alt="Nature Photography"
+                        class="portfolio-img w-full h-60 object-cover cursor-pointer transition duration-500 group-hover:scale-110" />
+                    <div
+                        class="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <h3 class="text-white text-xl font-semibold">Nature</h3>
+                    </div>
+                </div>
+                <!-- Item 5 - Urban -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                    <img src="img/gallery/5.jpg" alt="Urban Photography"
+                        class="portfolio-img w-full h-60 object-cover cursor-pointer transition duration-500 group-hover:scale-110" />
+                    <div
+                        class="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <h3 class="text-white text-xl font-semibold">Urban</h3>
+                    </div>
+                </div>
+                <!-- Item 6 - Creative -->
+                <div class="group relative overflow-hidden rounded-xl shadow-lg">
+                    <img src="img/gallery/6.jpg" alt="Creative Photography"
+                        class="portfolio-img w-full h-60 object-cover cursor-pointer transition duration-500 group-hover:scale-110" />
+                    <div
+                        class="pointer-events-none absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+                        <h3 class="text-white text-xl font-semibold">Creative</h3>
+                    </div>
+                </div>
+                <!-- HANYA SAMPAI DI SINI (6 FOTO) -->
+            </div>
+        </div>
+    </section>
+    <!-- Gallery Section End -->
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 hidden z-9999 bg-black/80 items-center justify-center">
+        <!-- Close -->
+        <button id="lightboxClose" class="absolute top-6 right-6 text-white text-3xl font-bold">
+            &times;
+        </button>
+        <!-- Prev -->
+        <button id="lightboxPrev"
+            class="absolute left-5 md:left-10 text-white text-4xl font-bold hover:text-orange-500 transition">
+            &#10094;
+        </button>
+        <!-- Image -->
+        <img id="lightboxImage"
+            class="max-w-[90%] max-h-[90%] rounded-xl shadow-2xl transition-transform duration-300 scale-95" />
+        <!-- Next -->
+        <button id="lightboxNext"
+            class="absolute right-5 md:right-10 text-white text-4xl font-bold hover:text-orange-500 transition">
+            &#10095;
+        </button>
+    </div>
+
+    <!-- Hobi Section Start (mengganti Clients) -->
+    <section id="clients"
+        class="pt-36 pb-32 bg-linear-to-br from-orange-700 via-orange-800 to-orange-900 overflow-hidden">
+        <div class="container">
+            <!-- Heading -->
+            <div class="w-full px-4">
+                <div class="mx-auto max-w-xl text-center mb-16">
+                    <h4 class="font-semibold text-lg text-orange-300 mb-2">Hobi & Aktivitas</h4>
+                    <h2 class="font-bold text-white text-3xl mb-4 sm:text-4xl lg:text-5xl">Passion & Kegiatan</h2>
+                    <p class="font-medium text-dark text-orange-100 md:text-lg">Berbagai kegiatan dan hobi yang saya
+                        tekuni di luar waktu kuliah.</p>
+                </div>
+            </div>
+            <!-- Slider Hobi -->
+            <div class="relative w-full overflow-hidden">
+                <div class="client-slider flex items-center gap-10">
+                    <!-- Fotografi -->
+                    <div class="hobby-slide-item">
+                        <div class="text-white text-center">
+                            <div
+                                class="w-16 h-16 bg-orange-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="camera" class="w-8 h-8 text-orange-300"></i>
+                            </div>
+                            <h3 class="font-bold text-xl mb-2">Fotografi</h3>
+                            <p class="text-orange-200">Landscape, Portrait, Street</p>
+                        </div>
+                    </div>
+                    <!-- Gym -->
+                    <div class="hobby-slide-item">
+                        <div class="text-white text-center">
+                            <div
+                                class="w-16 h-16 bg-orange-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="dumbbell" class="w-8 h-8 text-orange-300"></i>
+                            </div>
+                            <h3 class="font-bold text-xl mb-2">Gym</h3>
+                            <p class="text-orange-200">Strength & Conditioning</p>
+                        </div>
+                    </div>
+                    <!-- Running -->
+                    <div class="hobby-slide-item">
+                        <div class="text-white text-center">
+                            <div
+                                class="w-16 h-16 bg-orange-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="activity" class="w-8 h-8 text-orange-300"></i>
+                            </div>
+                            <h3 class="font-bold text-xl mb-2">Running</h3>
+                            <p class="text-orange-200">Jogging & Marathon</p>
+                        </div>
+                    </div>
+                    <!-- Editing -->
+                    <div class="hobby-slide-item">
+                        <div class="text-white text-center">
+                            <div
+                                class="w-16 h-16 bg-orange-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="edit" class="w-8 h-8 text-orange-300"></i>
+                            </div>
+                            <h3 class="font-bold text-xl mb-2">Editing</h3>
+                            <p class="text-orange-200">Photo & Video Editing</p>
+                        </div>
+                    </div>
+                    <!-- Duplikat untuk infinite loop -->
+                    <div class="hobby-slide-item">
+                        <div class="text-white text-center">
+                            <div
+                                class="w-16 h-16 bg-orange-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="camera" class="w-8 h-8 text-orange-300"></i>
+                            </div>
+                            <h3 class="font-bold text-xl mb-2">Fotografi</h3>
+                            <p class="text-orange-200">Landscape, Portrait, Street</p>
+                        </div>
+                    </div>
+                    <div class="hobby-slide-item">
+                        <div class="text-white text-center">
+                            <div
+                                class="w-16 h-16 bg-orange-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <i data-lucide="dumbbell" class="w-8 h-8 text-orange-300"></i>
+                            </div>
+                            <h3 class="font-bold text-xl mb-2">Gym</h3>
+                            <p class="text-orange-200">Strength & Conditioning</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section Start -->
+    <section id="blog" class="pt-36 pb-32 bg-slate-100 dark:bg-slate-900">
+        <div class="container">
+            <!-- Heading -->
+            <div class="w-full px-4">
+                <div class="max-w-xl mx-auto text-center mb-16">
+                    <h4 class="font-semibold text-lg text-orange-500 mb-2">Blog</h4>
+                    <h2 class="font-bold text-slate-800 dark:text-white text-3xl mb-4 sm:text-4xl lg:text-5xl">
+                        Tulisan & Tips
+                    </h2>
+                    <p class="font-medium text-slate-500 md:text-lg">
+                        Sharing pengalaman tentang fotografi, fitness, dan kehidupan mahasiswa.
+                    </p>
+                </div>
+            </div>
+            <!-- Blog Grid -->
+            <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:w-10/12 xl:mx-auto px-4">
+                <!-- Blog Card 1 - Fotografi -->
+                <article class="group bg-white dark:bg-slate-800 rounded-2xl shadow-lg overflow-hidden
+               transition duration-500 hover:-translate-y-2 hover:shadow-2xl">
+                    <!-- Image -->
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/600/400?random=20"
+                            class="w-full h-52 object-cover transition duration-500 group-hover:scale-110"
+                            alt="Tips Fotografi" />
+                        <!-- Category -->
+                        <span
+                            class="absolute top-4 left-4 bg-orange-500 text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            Fotografi
+                        </span>
+                    </div>
+                    <!-- Content -->
+                    <div class="p-6">
+                        <p class="text-sm text-slate-500 mb-2">20 Jan 2024 • 6 menit baca</p>
+                        <h3 class="mb-3">
+                            <a href="#" class="block font-semibold text-xl text-slate-800 dark:text-white
+                      hover:text-orange-500 transition line-clamp-2">
+                                Tips Memotret Landscape untuk Pemula
+                            </a>
+                        </h3>
+                        <p class="text-slate-500 mb-6 line-clamp-3">
+                            Panduan dasar untuk mengambil foto landscape yang menakjubkan dengan peralatan sederhana.
+                        </p>
+                        <a href="#" class="inline-flex items-center gap-1 text-orange-500 font-semibold text-sm
+                    transition-all group-hover:gap-2">
+                            Baca Selengkapnya
+                            <span class="text-lg">→</span>
+                        </a>
+                    </div>
+                </article>
+                <!-- Blog Card 2 - Gym -->
+                <article class="group bg-white dark:bg-slate-800 rounded-2xl shadow-lg overflow-hidden
+               transition duration-500 hover:-translate-y-2 hover:shadow-2xl">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/600/400?random=21"
+                            class="w-full h-52 object-cover transition duration-500 group-hover:scale-110"
+                            alt="Workout Routine" />
+                        <!-- Category -->
+                        <span
+                            class="absolute top-4 left-4 bg-orange-500 text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            Fitness
+                        </span>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-sm text-slate-500 mb-2">15 Jan 2024 • 8 menit baca</p>
+                        <h3 class="mb-3">
+                            <a href="#" class="block font-semibold text-xl text-slate-800 dark:text-white
+                      hover:text-orange-500 transition line-clamp-2">
+                                Rutinitas Gym untuk Mahasiswa Sibuk
+                            </a>
+                        </h3>
+                        <p class="text-slate-500 mb-6 line-clamp-3">
+                            Cara efektif menjaga kebugaran tubuh meskipun memiliki jadwal kuliah yang padat.
+                        </p>
+                        <a href="#" class="inline-flex items-center gap-1 text-orange-500 font-semibold text-sm
+                    transition-all group-hover:gap-2">
+                            Baca Selengkapnya
+                            <span class="text-lg">→</span>
+                        </a>
+                    </div>
+                </article>
+                <!-- Blog Card 3 - Editing -->
+                <article class="group bg-white dark:bg-slate-800 rounded-2xl shadow-lg overflow-hidden
+               transition duration-500 hover:-translate-y-2 hover:shadow-2xl">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/600/400?random=22"
+                            class="w-full h-52 object-cover transition duration-500 group-hover:scale-110"
+                            alt="Editing Tutorial" />
+                        <!-- Category -->
+                        <span
+                            class="absolute top-4 left-4 bg-orange-500 text-white text-xs font-semibold px-3 py-1 rounded-full">
+                            Editing
+                        </span>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-sm text-slate-500 mb-2">10 Jan 2024 • 7 menit baca</p>
+                        <h3 class="mb-3">
+                            <a href="#" class="block font-semibold text-xl text-slate-800 dark:text-white
+                      hover:text-orange-500 transition line-clamp-2">
+                                Teknik Dasar Editing Foto dengan Lightroom
+                            </a>
+                        </h3>
+                        <p class="text-slate-500 mb-6 line-clamp-3">
+                            Belajar editing foto dasar menggunakan Adobe Lightroom untuk hasil yang profesional.
+                        </p>
+                        <a href="#" class="inline-flex items-center gap-1 text-orange-500 font-semibold text-sm
+                    transition-all group-hover:gap-2">
+                            Baca Selengkapnya
+                            <span class="text-lg">→</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            <!-- Load More -->
+            <div class="text-center mt-16">
+                <button class="px-8 py-3 rounded-full bg-orange-500 text-white font-semibold
+               hover:bg-orange-600 transition hover:shadow-xl">
+                    Muat Artikel Lainnya
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- Blog Section End -->
+
+    <!-- Contact Section Start -->
+    <section id="contact" class="pt-36 pb-32 bg-slate-50 dark:bg-slate-900">
+        <div class="container">
+            <!-- Heading -->
+            <div class="w-full px-4">
+                <div class="max-w-2xl mx-auto text-center mb-16">
+                    <h4 class="font-semibold text-lg text-orange-500 mb-2">Contact</h4>
+                    <h2 class="font-bold text-3xl sm:text-4xl lg:text-5xl text-slate-800 dark:text-white mb-4">
+                        Hubungi Saya
+                    </h2>
+                    <p class="text-slate-500 md:text-lg">
+                        Tertarik berkolaborasi foto, diskusi fitness, atau sekadar menyapa? Silakan hubungi saya!
+                    </p>
+                </div>
+            </div>
+            <!-- Card Form -->
+            <div class="w-full px-4">
+                <div class="max-w-2xl mx-auto bg-white dark:bg-slate-800 rounded-2xl shadow-xl p-8 sm:p-10">
+
+                    <form id="contactForm" class="space-y-8">
+                        <!-- Nama -->
+                        <div class="relative">
+                            <input type="text" id="name" required class="peer w-full bg-transparent border border-slate-300 dark:border-slate-600 
+                     text-slate-800 dark:text-white p-4 rounded-xl outline-none
+                     focus:ring-2 focus:ring-orange-400 focus:border-orange-400 transition" />
+                            <label for="name" class="absolute left-4 top-4 text-slate-500 
+                     peer-focus:text-orange-400 peer-focus:-top-3 peer-focus:text-sm
+                     peer-valid:-top-3 peer-valid:text-sm
+                     bg-white dark:bg-slate-800 px-1 transition">
+                                Nama
+                            </label>
+                        </div>
+                        <!-- Email -->
+                        <div class="relative">
+                            <input type="email" id="email" required class="peer w-full bg-transparent border border-slate-300 dark:border-slate-600 
+                     text-slate-800 dark:text-white p-4 rounded-xl outline-none
+                     focus:ring-2 focus:ring-orange-400 focus:border-orange-400 transition" />
+                            <label for="email" class="absolute left-4 top-4 text-slate-500 
+                     peer-focus:text-orange-400 peer-focus:-top-3 peer-focus:text-sm
+                     peer-valid:-top-3 peer-valid:text-sm
+                     bg-white dark:bg-slate-800 px-1 transition">
+                                Email
+                            </label>
+                        </div>
+                        <!-- Pesan -->
+                        <div class="relative">
+                            <textarea id="message" rows="4" required class="peer w-full bg-transparent border border-slate-300 dark:border-slate-600 
+                     text-slate-800 dark:text-white p-4 rounded-xl outline-none resize-none
+                     focus:ring-2 focus:ring-orange-400 focus:border-orange-400 transition"></textarea>
+                            <label for="message" class="absolute left-4 top-4 text-slate-500 
+                     peer-focus:text-orange-400 peer-focus:-top-3 peer-focus:text-sm
+                     peer-valid:-top-3 peer-valid:text-sm
+                     bg-white dark:bg-slate-800 px-1 transition">
+                                Pesan
+                            </label>
+                        </div>
+                        <!-- Button -->
+                        <button type="submit" class="w-full bg-linear-to-r from-orange-400 to-orange-500 
+                   hover:from-orange-500 hover:to-orange-600
+                   text-white font-semibold py-3 rounded-full
+                   transition duration-300 hover:shadow-2xl active:scale-95">
+                            Kirim Pesan 🚀
+                        </button>
+                        <!-- Status -->
+                        <p id="formStatus" class="text-center text-sm"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section End -->
+
+    <!-- Footer Start -->
+    <footer class="bg-black pt-24 pb-12">
+        <div class="container">
+            <div class="flex flex-wrap">
+                <div class="w-full px-4 mb-12 text-slate-300 font-medium md:w-1/3">
+                    <h2 class="font-bold text-3xl text-white mb-5">Ilmu Komputer</h2>
+                    <h3 class="font-bold text-2xl mb-2">Universitas Subang</h3>
+                    <p>ridwan@unsub.ac.id</p>
+                    <p>+62 838-2195-8153</p>
+                    <p>Jl. R.A Kartini KM3, Subang</p>
+                </div>
+                <div class="w-full px-4 mb-12 md:w-1/3">
+                    <h3 class="font-semibold text-xl text-white mb-5">Media Sosial</h3>
+                    <ul class="text-slate-300">
+                        <li>
+                            <a href="https://www.instagram.com/ridwann_kiwan?igsh=a3pkdmZnYzZyNXNz" target="_blank"
+                                class="inline-block text-base hover:text-orange-400 mb-3">Instagram</a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/6283821958153" target="_blank"
+                                class="inline-block text-base hover:text-orange-400 mb-3">WhatsApp</a>
+                        </li>
+                        <li>
+                            <a href="https://instagram.com" target="_blank"
+                                class="inline-block text-base hover:text-orange-400 mb-3">Fotografi</a>
+                        </li>
+                        <li>
+                            <a href="mailto:ridwan@unsub.ac.id" target="_blank"
+                                class="inline-block text-base hover:text-orange-400 mb-3">Email</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="w-full px-4 mb-12 md:w-1/3">
+                    <h3 class="font-semibold text-xl text-white mb-5">Navigasi</h3>
+                    <ul class="text-slate-300">
+                        <li><a href="#home" class="inline-block text-base hover:text-orange-400 mb-3">Beranda</a></li>
+                        <li><a href="#about" class="inline-block text-base hover:text-orange-400 mb-3">About</a></li>
+                        <li><a href="#gallery" class="inline-block text-base hover:text-orange-400 mb-3">Gallery</a>
+                        </li>
+                        <li><a href="#clients" class="inline-block text-base hover:text-orange-400 mb-3">Hobi</a></li>
+                        <li><a href="#blog" class="inline-block text-base hover:text-orange-400 mb-3">Blog</a></li>
+                        <li><a href="#contact" class="inline-block text-base hover:text-orange-400 mb-3">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="w-full pt-10 border-t border-slate-700">
+                <!-- Social Icons -->
+                <div class="flex items-center justify-center gap-4 mb-5">
+                    <a href="https://www.instagram.com/ridwann_kiwan?igsh=a3pkdmZnYzZyNXNz" target="_blank"
+                        class="social-btn" aria-label="Instagram">
+                        <i data-lucide="instagram"></i>
+                    </a>
+                    <a href="https://wa.me/6283821958153" target="_blank" class="social-btn" aria-label="WhatsApp">
+                        <i data-lucide="message-circle"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" class="social-btn" aria-label="Camera">
+                        <i data-lucide="camera"></i>
+                    </a>
+                    <a href="mailto:ridwan@unsub.ac.id" target="_blank" class="social-btn" aria-label="Email">
+                        <i data-lucide="mail"></i>
+                    </a>
+                </div>
+                <!-- Footer Text -->
+                <p class="font-medium text-sm text-slate-500 text-center">
+                    Dibuat dengan
+                    <button id="loveBtn" class="relative inline-flex items-center justify-center text-orange-500 mx-1"
+                        aria-label="Love">
+                        <span id="loveIcon" class="inline-block leading-none select-none">❤️</span>
+                    </button>
+                    oleh
+                    <a href="https://www.instagram.com/ridwann_kiwan?igsh=a3pkdmZnYzZyNXNz" target="_blank"
+                        class="font-bold text-orange-400">
+                        Ridwan Fathul Hoer
+                    </a>,
+                    menggunakan
+                    <a href="https://tailwindcss.com/" target="_blank" class="font-bold text-orange-500">
+                        Tailwind CSS v4.1
+                    </a>.
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-orange-500 text-white
+           shadow-lg flex items-center justify-center text-2xl
+           hover:bg-orange-600 transition-all duration-300 opacity-0">
+        ↑
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="src/script.js" defer></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

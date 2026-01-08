@@ -1,0 +1,323 @@
+@import "tailwindcss";
+
+.navbar-fixed {
+  @apply fixed z-9999 backdrop-blur-md;
+  box-shadow: inset 0 -1px 0 0 rgba(0, 0, 0, 0.2);
+}
+
+.hamburger-line {
+  @apply w-7.5 h-0.5 my-2 block bg-black dark:bg-white;
+}
+
+.hamburger-active > span:nth-child(1) {
+  @apply rotate-45;
+}
+
+.hamburger-active > span:nth-child(2) {
+  @apply scale-0;
+}
+
+.hamburger-active > span:nth-child(3) {
+  @apply origin-bottom-left -rotate-45;
+}
+
+/* Tambahkan varian dark secara manual */
+@variant dark (&:where(.dark, .dark *)) {
+}
+
+/* styling dark mode */
+.dark body {
+  background-color: #0f172a; 
+  color: white;
+}
+
+.dark header {
+  backdrop-filter: blur(6px);
+}
+
+.dark blog {
+  background-color: #0f172a;
+}
+
+.dark footer {
+  background-color: #0f172a;
+}
+
+#icon-sun-moon::before {
+  content: "☀️";
+  display: block;
+  font-size: 22px;
+  transition: transform 0.5s ease-in-out, opacity 0.5s ease-in-out;
+}
+
+/* Saat mode gelap → ikon bulan */
+.dark #icon-sun-moon::before {
+  content: "🌙";
+  font-size: 22px;
+  transform: rotate(180deg) scale(0.9);
+}
+
+/* Love Pop Animation */
+@keyframes love-pop {
+  0% {
+    transform: scale(1);
+  }
+  30% {
+    transform: scale(1.4);
+  }
+  60% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.love-animate {
+  animation: love-pop 0.4s ease-in-out;
+}
+
+/* Love burst effect */
+.love-burst {
+  position: absolute;
+  font-size: 14px;
+  animation: burst 0.6s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes burst {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--x), var(--y)) scale(1.5);
+  }
+}
+
+/* Social Button - Warna Oren */
+.social-btn {
+  @apply w-11 h-11 rounded-full flex items-center justify-center
+         border border-slate-300 text-slate-400
+         hover:border-orange-400 hover:bg-orange-400 hover:text-white
+         transition duration-300;
+}
+
+.social-btn i {
+  @apply w-5 h-5;
+}
+
+.social-btn:hover i {
+  transform: scale(1.15);
+}
+
+.social-btn:active {
+  transform: scale(0.9);
+}
+
+/* Social button mini untuk hero section - Warna Oren */
+.social-btn-mini {
+  @apply w-10 h-10 rounded-full flex items-center justify-center
+         border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400
+         hover:border-orange-400 hover:bg-orange-400 hover:text-white dark:hover:text-white
+         transition-all duration-300 hover:scale-110 active:scale-95;
+}
+
+.social-btn-mini i {
+  @apply w-4 h-4;
+}
+
+/* Hobby Item Styling */
+.hobby-item {
+  @apply flex flex-col items-center justify-center w-20 h-20 rounded-xl
+         border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300
+         hover:border-orange-400 hover:bg-orange-400 hover:text-white dark:hover:text-white
+         transition-all duration-300 hover:scale-105 active:scale-95;
+}
+
+.hobby-item i {
+  @apply w-6 h-6;
+}
+
+/* Hobby Slide Item */
+.hobby-slide-item {
+  @apply flex items-center justify-center min-w-65 p-8 rounded-2xl bg-white/5 backdrop-blur-md
+         hover:bg-orange-500/10 transition duration-300;
+}
+
+.client-slider {
+  animation: slide 30s linear infinite;
+}
+
+.client-item {
+  @apply flex items-center justify-center min-w-65 p-8 rounded-2xl bg-white/5 backdrop-blur-md;
+}
+
+.client-item img {
+  @apply h-16 lg:h-20 grayscale opacity-70 transition duration-500;
+}
+
+.client-item:hover img {
+  @apply grayscale-0 opacity-100 scale-110;
+}
+
+/* Pause saat hover */
+.client-slider:hover {
+  animation-play-state: paused;
+}
+
+/* Animasi */
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Animasi blob yang lebih smooth */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+}
+
+.floating {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Glowing text effect - Warna Oren */
+.glow-text {
+  text-shadow: 0 0 10px rgba(249, 115, 22, 0.5),
+               0 0 20px rgba(249, 115, 22, 0.3),
+               0 0 30px rgba(249, 115, 22, 0.1);
+}
+
+/* Gradient border animation - Warna Oren */
+@keyframes gradient-border {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animated-gradient-border {
+  background: linear-gradient(90deg, #f97316, #fb923c, #f97316);
+  background-size: 200% 100%;
+  animation: gradient-border 3s ease infinite;
+}
+
+/* Typewriter cursor blink */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.typewriter-cursor {
+  animation: blink 1s infinite;
+}
+
+/* Custom orange color classes for consistency */
+.text-orange-500 {
+  color: #f97316;
+}
+
+.bg-orange-500 {
+  background-color: #f97316;
+}
+
+.border-orange-500 {
+  border-color: #f97316;
+}
+
+.hover\:text-orange-500:hover {
+  color: #f97316;
+}
+
+.hover\:bg-orange-600:hover {
+  background-color: #ea580c;
+}
+
+.from-orange-500 {
+  --tw-gradient-from: #f97316;
+}
+
+.to-orange-600 {
+  --tw-gradient-to: #ea580c;
+}
+
+.from-orange-400 {
+  --tw-gradient-from: #fb923c;
+}
+
+.to-orange-500 {
+  --tw-gradient-to: #f97316;
+}
+
+.from-orange-700 {
+  --tw-gradient-from: #c2410c;
+}
+
+.via-orange-800 {
+  --tw-gradient-via: #9a3412;
+}
+
+.to-orange-900 {
+  --tw-gradient-to: #7c2d12;
+}
+
+.text-orange-300 {
+  color: #fdba74;
+}
+
+.text-orange-200 {
+  color: #fed7aa;
+}
+
+.text-orange-100 {
+  color: #ffedd5;
+}
+
+.bg-orange-100 {
+  background-color: #ffedd5;
+}
+
+.bg-orange-900\/30 {
+  background-color: rgba(124, 45, 18, 0.3);
+}
+
+.dark\:bg-orange-900\/20 {
+  &:where(.dark, .dark *) {
+    background-color: rgba(124, 45, 18, 0.2);
+  }
+}
+
+.border-orange-200 {
+  border-color: #fed7aa;
+}
+
+.dark\:border-orange-800 {
+  &:where(.dark, .dark *) {
+    border-color: #9a3412;
+  }
+}
+
+.text-orange-600 {
+  color: #ea580c;
+}
+
+.dark\:text-orange-400 {
+  &:where(.dark, .dark *) {
+    color: #fb923c;
+  }
+}
